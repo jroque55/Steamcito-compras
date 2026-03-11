@@ -10,10 +10,10 @@ public class ErrorResponse {
     private Integer statusCode;
     private LocalDateTime timestamp;
 
-    public ErrorResponse(String message, Integer statusCode, LocalDateTime timestamp) {
+    public ErrorResponse(String message, Integer statusCode) {
         this.message = message;
         this.statusCode = statusCode;
-        this.timestamp = timestamp;
+        this.timestamp = LocalDateTime.now();
     }
 
 

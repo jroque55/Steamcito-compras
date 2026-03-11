@@ -13,7 +13,6 @@ import java.util.List;
 @RequestMapping("/compra")
 public class CompraController {
 
-    @Autowired
     private CompraService compraService;
 
     @PostMapping("/realizarCompra")
